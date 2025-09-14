@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Shopping Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <h1 class="logo">🛍️ فروشگاه لوکس من</h1>
+    <input type="text" id="search" placeholder="جستجو محصول..." class="search">
+    <button id="cart-toggle" class="cart-btn">سبد خرید (<span id="cart-count">0</span>)</button>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <!-- Products Section -->
+    <section class="products" id="products">
+      <!-- محصولات اینجا با جاوااسکریپت رندر می‌شوند -->
+    </section>
+
+    <!-- Cart Panel -->
+    <aside class="cart" id="cart-panel" aria-hidden="true">
+      <h2>🛒 سبد خرید</h2>
+      <div id="cart-items"></div>
+      <div class="cart-summary">
+        <strong>مجموع:</strong>
+        <span id="cart-total">$0</span>
+      </div>
+      <div class="cart-actions">
+        <button id="clear-cart" class="ghost-btn">خالی کردن</button>
+        <button id="checkout" class="primary-btn" disabled>پرداخت</button>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast"></div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
